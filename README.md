@@ -14,7 +14,7 @@ remuxed without re-encoding, so the video and audio are left untouched.
 ## Install
 
 ```sh
-pipx install git+<repo-url>     # or, from a clone:  pipx install .
+pipx install git+https://github.com/rdefeo/srtsnip.git     # or, from a clone:  pipx install .
 ```
 
 This puts a `srtsnip` command on your PATH. You can also run the script
@@ -30,7 +30,7 @@ srtsnip movie.mkv --track 2    # edit the 2nd subtitle track directly
 
 | Key            | Action                                                  |
 |----------------|---------------------------------------------------------|
-| ↑ / ↓, PgUp/PgDn | Move the highlight                                    |
+| Up/Down, PgUp/PgDn | Move the highlight                                    |
 | `b` / `e`      | Jump to the beginning / end                             |
 | `d`            | Delete the highlighted subtitle (the rest are re-numbered) |
 | `u`            | Undo the last delete                                    |
